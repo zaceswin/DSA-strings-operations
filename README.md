@@ -20,3 +20,6 @@ This project demonstrates basic string operations in Python:
 
 ```bash
 python string_operations.py
+
+## Learning Outcome
+This project helped me understand string manipulation and basic optimization techniques in Python.
